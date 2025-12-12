@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Background Gradient Circle -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skinTone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4a460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="150" cy="150" r="150" fill="url(#bgGradient)"/>
+  
+  <!-- Head -->
+  <circle cx="150" cy="95" r="45" fill="url(#skinTone)"/>
+  
+  <!-- Hair -->
+  <path d="M 105 95 Q 105 55 150 50 Q 195 55 195 95" fill="#1a1a1a"/>
+  
+  <!-- Eyes -->
+  <circle cx="135" cy="90" r="4" fill="#1a1a1a"/>
+  <circle cx="165" cy="90" r="4" fill="#1a1a1a"/>
+  <circle cx="136" cy="89" r="1.5" fill="white"/>
+  <circle cx="166" cy="89" r="1.5" fill="white"/>
+  
+  <!-- Nose -->
+  <path d="M 150 100 L 148 110 L 152 110" fill="#d4a574"/>
+  
+  <!-- Mouth -->
+  <path d="M 140 115 Q 150 120 160 115" stroke="#8b4513" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Body/Shirt -->
+  <rect x="100" y="145" width="100" height="80" rx="20" fill="#2d3748"/>
+  
+  <!-- Shirt Pattern (DevOps related) -->
+  <text x="150" y="190" font-size="24" text-anchor="middle" fill="white" font-weight="bold">⚙️</text>
+  
+  <!-- Arms -->
+  <rect x="70" y="155" width="30" height="50" rx="15" fill="url(#skinTone)"/>
+  <rect x="200" y="155" width="30" height="50" rx="15" fill="url(#skinTone)"/>
+  
+  <!-- Hands -->
+  <circle cx="65" cy="210" r="10" fill="url(#skinTone)"/>
+  <circle cx="235" cy="210" r="10" fill="url(#skinTone)"/>
+  
+  <!-- Badge/Tech Icon -->
+  <circle cx="220" cy="80" r="20" fill="#f5576c"/>
+  <text x="220" y="87" font-size="24" text-anchor="middle" fill="white">☁️</text>
+</svg>
